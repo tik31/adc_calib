@@ -1,0 +1,56 @@
+# ModelSim files
+sim/modelsim_work/
+sim/work/
+sim/*.wdb
+sim/transcript
+sim/*.vcd
+sim/vcd.fst
+sim/vcd.fst.hier
+sim/*.hist
+sim/*.ini
+
+# Vivado/Quartus files
+*.o
+*.a
+*.so
+*.out
+*.exe
+*.dSYM/
+
+# Build artifacts
+*.rpt
+*.syr
+*.xrpt
+*.xml
+
+# Backup files
+*~
+*.bak
+*.swp
+.swp*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Distribution
+dist/
+build/
+
+# Logs
+*.log
+
+# Generated documentation
+_build/
