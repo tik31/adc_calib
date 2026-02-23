@@ -1,0 +1,16 @@
+$date
+	Mon Feb 23 19:35:36 2026
+$end
+$version
+	ModelSim Version 10.2c
+$end
+$timescale
+	1ps
+$end
+
+$scope module adc_calibration_tb $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+$end
